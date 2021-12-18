@@ -1,3 +1,5 @@
+By studying Nefilim ransomware through cyber threat intelligence, all of its TTPs and behavior have been extracted. The link below shows the mapping of Nefilim’s TTPs to MITRE (ATT&CK content version 10.1) and the high-level plan that will be used for the Adversary Emulation. 
+
 | Tactics | Techniques | Procedures |
 | --- | --- | --- |
 | Initial Access | T1133: External Remote Services | Vulnerability in the Citrix Application Delivery Controller (CVE-2019-19781) |
