@@ -7,13 +7,13 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Privilege Escalation** | T1068: Exploitation for privilege escalation | PCVE-2017-0213 MS vulnerability to elevate privileges |
 | **Defense Evasion** | T1550: Use Alternate Authentication Material | Meterpreter PsExec Module Pass the hash (PTH) |
 | **Defense Evasion** | T1562.001: Impair Defenses: Disable or Modify Tools | Tools to disable endpoint security: GMER, Process Hacker, PCHunter, Revo Uninstaller |
-| **Defense Evasion** | T1070.004: Indicator Removal on Host: File Deletion. | Nefilim removes itself from the target systems after infection. <br><br>Commands to use: <br><br>*del "C:\Windows\Temp\<ransomware_file>.exe" /s /f /q* |
+| **Defense Evasion** | T1070.004: Indicator Removal on Host: File Deletion. | Nefilim removes itself from the target systems after infection. <br><br>Commands to use:<br>*del "C:\Windows\Temp\<ransomware_file>.exe" /s /f /q* |
 | **Credential Access** | T1003: OS Credential Dumping | Lazagne or Mimikatz to harvest/dump credentials. |
 | **Credential Access** | T1555: Credentials from Password Stores | Network Password Recovery by Nirsoft (NetPass) to extract passwords from browsers, emails, etc. |
-| **Discovery** | T1082: System Information Discovery | Nefilim obtains Cryptographic Machine GUID by querying the value of Cryptographic Machine GUID.<br><br>Commands to use:<br><br> reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography |
+| **Discovery** | T1082: System Information Discovery | Nefilim obtains Cryptographic Machine GUID by querying the value of Cryptographic Machine GUID.<br><br>Commands to use:<br> reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography |
 | **Discovery** | T1046: Network Service Scanning | NetScan to discover machines on the network. |
-| **Discovery** | T1018: Remote system discovery | Nefilim reads the hosts file to list other systems by IP addresses and hostnames on the network. <br><br>Commands to use:<br><br>type C:\Windows\System32\drivers\etc\hosts<br>more C:\Windows\System32\drivers\etc\hosts |
+| **Discovery** | T1018: Remote system discovery | Nefilim reads the hosts file to list other systems by IP addresses and hostnames on the network. <br><br>Commands to use:<br>type C:\Windows\System32\drivers\etc\hosts<br>more C:\Windows\System32\drivers\etc\hosts |
 | **Discovery** | T1482: Domain Trust Discovery | AdFind and BloodHound/SharpHound to search for Active Directory setup attributes. |
-| **Discovery** | T1083 - File and directory discovery* | Nefilim enumerates files before encrypting them.<br><br>Commands to use:<br><br>tree<br>find /i "berenstain" C:\Users\studentadmin\Documents\OperationBerenstain\*.txt |
-| **Discovery** | T1049: System Network Connections Discovery | Mapping of admin shares.<br><br>Commands to use:<br><br>net use \\ad-srv\c$ |
-| **Discovery** | T1016: System Network Configuration Discovery | Internal Reconnaissance for System Owner/User/Group Discovery.<br><br>Commands to use:<br><br> whoami, ipconfig, hostname, net local group administrators |
+| **Discovery** | T1083 - File and directory discovery* | Nefilim enumerates files before encrypting them.<br><br>Commands to use:<br>tree<br>find /i "berenstain" C:\Users\studentadmin\Documents\OperationBerenstain\*.txt |
+| **Discovery** | T1049: System Network Connections Discovery | Mapping of admin shares.<br><br>Commands to use:<br>net use \\ad-srv\c$ |
+| **Discovery** | T1016: System Network Configuration Discovery | Internal Reconnaissance for System Owner/User/Group Discovery.<br><br>Commands to use:<br> whoami, ipconfig, hostname, net local group administrators |
