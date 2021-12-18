@@ -19,5 +19,4 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Discovery** | T1016: System Network Configuration Discovery | Internal Reconnaissance for System Owner/User/Group Discovery.<br><br>Commands to use:<br> whoami, ipconfig, hostname, net local group administrators |
 | **Lateral Movement** | T1570: Lateral Tool Transfer | Nefilim operators utilize a set of batch files to copy the tools and the ransomware to network computers. |
 | **Lateral Movement** | T1021.002: Remote Services: SMB/Windows Admin Shares | Nefilim operators utilize a set of batch files to remotely execute the tools and ransomware using PsExec or WMI to execute the commands. |
-| **Collection** | T1560.001: Archive Collected Data: Archive via Utility | 7zip to archive the sensitive data.<br>Commands to use:
-7za.exe a -mx win10a.zip C:\Users\studentadmin\Documents\OperationBerenstain |
+| **Collection** | T1560.001: Archive Collected Data: Archive via Utility | 7zip to archive the sensitive data. |
