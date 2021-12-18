@@ -17,3 +17,4 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Discovery** | T1083 - File and directory discovery* | Nefilim enumerates files before encrypting them.<br><br>Commands to use:<br>tree<br>find /i "berenstain" C:\Users\studentadmin\Documents\OperationBerenstain\*.txt |
 | **Discovery** | T1049: System Network Connections Discovery | Mapping of admin shares.<br><br>Commands to use:<br>net use \\ad-srv\c$ |
 | **Discovery** | T1016: System Network Configuration Discovery | Internal Reconnaissance for System Owner/User/Group Discovery.<br><br>Commands to use:<br> whoami, ipconfig, hostname, net local group administrators |
+| **Lateral Movement** | T1570: Lateral Tool Transfer | Nefilim operators utilize a set of batch files to copy the tools and the ransomware to network computers. |
