@@ -1,1 +1,0 @@
-[MITRE Mapping of Nefilim Ransomware](https://github.com/btforensics/GPENBuddyT/wiki/MITRE-Mapping-of-Nefilim-Ransomware)
