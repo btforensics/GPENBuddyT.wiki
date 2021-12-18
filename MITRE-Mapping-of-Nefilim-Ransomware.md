@@ -11,5 +11,7 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Credential Access** | T1003: OS Credential Dumping | Lazagne or Mimikatz to harvest/dump credentials. |
 | **Credential Access** | T1555: Credentials from Password Stores | Network Password Recovery by Nirsoft (NetPass) to extract passwords from browsers, emails, etc. |
 | **Discovery** | T1082: System Information Discovery | Nefilim obtains Cryptographic Machine GUID by querying the value of Cryptographic Machine GUID.<br><br>Commands to use:<br><br> reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography |
-
+| **Discovery** | T1046: Network Service Scanning | NetScan to discover machines on the network. |
+| **Discovery** | T1018: Remote system discovery | Nefilim reads the hosts file to list other systems by IP addresses and hostnames on the network. <br><br>Commands to use:<br><br>type C:\Windows\System32\drivers\etc\hosts<br>more C:\Windows\System32\drivers\etc\hosts |
+ |
   
