@@ -21,3 +21,4 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Lateral Movement** | T1021.002: Remote Services: SMB/Windows Admin Shares | Nefilim operators utilize a set of batch files to remotely execute the tools and ransomware using PsExec or WMI to execute the commands. |
 | **Collection** | T1560.001: Archive Collected Data: Archive via Utility | 7zip to archive the sensitive data.<br><br>Commands to use:<br>7za.exe a -mx win10a.zip C:\Users\studentadmin\Documents\OperationBerenstain |
 | **Command and Control** | T1071: Application Layer Protocol | APTSimulator tool to simulate Cobalt strike beacon. |
+| **Exfiltration** | T1567.002: Exfiltration Over Web Service: Exfiltration to Cloud Storage | Move the collected archived to the MEGASync folder to exfiltrate the data. |
