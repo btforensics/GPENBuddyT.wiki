@@ -22,3 +22,4 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Collection** | T1560.001: Archive Collected Data: Archive via Utility | 7zip to archive the sensitive data.<br><br>Commands to use:<br>7za.exe a -mx win10a.zip C:\Users\studentadmin\Documents\OperationBerenstain |
 | **Command and Control** | T1071: Application Layer Protocol | APTSimulator tool to simulate Cobalt strike beacon. |
 | **Exfiltration** | T1567.002: Exfiltration Over Web Service: Exfiltration to Cloud Storage | Move the collected archived to the MEGASync folder to exfiltrate the data. |
+| **Impact** | T1490: Inhibit System Recovery | Delete all volume shadow copies, Windows recovery features and backup catalog. |
