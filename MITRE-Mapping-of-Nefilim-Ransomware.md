@@ -14,5 +14,3 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Discovery** | T1046: Network Service Scanning | NetScan to discover machines on the network. |
 | **Discovery** | T1018: Remote system discovery | Nefilim reads the hosts file to list other systems by IP addresses and hostnames on the network. <br><br>Commands to use:<br><br>type C:\Windows\System32\drivers\etc\hosts<br>more C:\Windows\System32\drivers\etc\hosts |
 | **Discovery** | T1482: Domain Trust Discovery | AdFind and BloodHound/SharpHound to search for Active Directory setup attributes. |
-| **Discovery** | T1083 - File and directory discovery* | Nefilim enumerates files before encrypting them.<br><br>Commands to use:<br><br>tree<br>
-find "/i" "berenstain" C:\Users\studentadmin\Documents\OperationBerenstain\*.txt |
