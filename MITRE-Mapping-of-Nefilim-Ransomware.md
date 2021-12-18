@@ -7,9 +7,9 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Privilege Escalation** | T1068: Exploitation for privilege escalation | PCVE-2017-0213 MS vulnerability to elevate privileges |
 | **Defense Evasion** | T1550: Use Alternate Authentication Material | Meterpreter PsExec Module Pass the hash (PTH) |
 | **Defense Evasion** | T1562.001: Impair Defenses: Disable or Modify Tools | Tools to disable endpoint security: GMER, Process Hacker, PCHunter, Revo Uninstaller |
-| **Defense Evasion** | T1070.004: Indicator Removal on Host: File Deletion. | Nefilim removes itself from the target systems after infection. <br>Commands to use: <br><br>*del "C:\Windows\Temp\<ransomware_file>.exe" /s /f /q* |
+| **Defense Evasion** | T1070.004: Indicator Removal on Host: File Deletion. | Nefilim removes itself from the target systems after infection. <br><br>Commands to use: <br><br>*del "C:\Windows\Temp\<ransomware_file>.exe" /s /f /q* |
 | **Credential Access** | T1003: OS Credential Dumping | Lazagne or Mimikatz to harvest/dump credentials. |
 | **Credential Access** | T1555: Credentials from Password Stores | Network Password Recovery by Nirsoft (NetPass) to extract passwords from browsers, emails, etc. |
-| **Discovery** | T1082: System Information Discovery | Nefilim obtains Cryptographic Machine GUID by querying the value of Cryptographic Machine GUID.<br>Commands to use:<br><br> reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography |
+| **Discovery** | T1082: System Information Discovery | Nefilim obtains Cryptographic Machine GUID by querying the value of Cryptographic Machine GUID.<br><br>Commands to use:<br><br> reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography |
 
   
