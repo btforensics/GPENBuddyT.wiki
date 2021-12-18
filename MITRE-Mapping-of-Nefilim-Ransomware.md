@@ -16,3 +16,4 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Discovery** | T1482: Domain Trust Discovery | AdFind and BloodHound/SharpHound to search for Active Directory setup attributes. |
 | **Discovery** | T1083 - File and directory discovery* | Nefilim enumerates files before encrypting them.<br><br>Commands to use:<br><br>tree<br>find /i "berenstain" C:\Users\studentadmin\Documents\OperationBerenstain\*.txt |
 | **Discovery** | T1049: System Network Connections Discovery | Mapping of admin shares.<br><br>Commands to use:<br><br>net use \\ad-srv\c$ |
+| **Discovery** | T1016: System Network Configuration Discovery | Internal Reconnaissance for System Owner/User/Group Discovery.<br><br>Commands to use:<br><br> whoami, ipconfig, hostname, net local group administrators |
