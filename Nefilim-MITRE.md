@@ -1,4 +1,4 @@
 | Tactics | Techniques | Procedures |
 | --- | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| Initial Access | T1133: External Remote Services | Vulnerability in the Citrix Application Delivery Controller (CVE-2019-19781) |
+| Persistence | T1574.002: Hijack Execution Flow: DLL Side-Loading | PowerSploit code injection through Invoke-DllInjection module |
