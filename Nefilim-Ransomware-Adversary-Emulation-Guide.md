@@ -157,7 +157,7 @@ hostname
 net localgroup administrators
 ```
 
-## 4.7. Initial Access
+## 4.7. Lateral Movement
 
 **T1570: Lateral Tool Transfer.** Nefilim operators use batch files to transfer their tools and the Nefilim ransomware to their target machines. They utilize the “copy” command, WMI or PsExec to transfer the files to “C$\windows\temp”.  In this emulation, two batch files were created: copy_a.bat which contains a script that copies a.bat (a batch file that contains script to disable certain services), and copy_ran.bat which includes the script to copy nefilim_emulate.exe. The batch files were executed in the win10-client1 (192.168.1.11) machine transferring the files to ad-srv (192.168.1.2).   Listed below are the contents of each batch files.
 
@@ -268,3 +268,9 @@ wbadmin to delete the backup catalog.
 ```
 wbadmin delete catalog -quiet
 ```
+
+**T1486: Data Encrypted for Impact.** Nefilim encrypts files on the target system using AES-128. An RSA-2048 embedded in the ransomware executable will then encrypt the AES encryption key, then drops a ransom note NEFILIM-DECRYPT.txt. In this emulation however, a ransomware emulator (nefilim_emulate.exe) was utilized, which is customized to only encrypt specific directories/files. 
+
+The image below is the result of the encryption of nefilim_emulator.exe which was executed via PsExec as discussed in detail in the Lateral Movement Section.
+
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/encrypted.PNG)
