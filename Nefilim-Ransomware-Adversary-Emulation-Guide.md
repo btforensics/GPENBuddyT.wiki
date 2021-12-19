@@ -35,3 +35,9 @@ Once injected, it would connect to the attacker machine (192.168.1.30:1337) list
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler3.png)
 
+## 4.3 Privilege Escalation
+This has been emulated using an executable CVE-2017-0213.exe developed by [Google Security Research](https://github.com/WindowsExploits/Exploits/tree/master/CVE-2017-0213) (Google Security Research, 2017). 
+
+`.\CVE-2017-0213_x64.exe`
+
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CVE-2017-0213.PNG)
