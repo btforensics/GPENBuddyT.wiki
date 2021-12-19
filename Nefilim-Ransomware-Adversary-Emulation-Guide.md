@@ -147,3 +147,12 @@ find /i "berenstain" C:\Users\user1.CORETECH\Documents\OperationBerenstain\*.txt
 ```
 net use \\ad-srv\c$
 ```
+
+**T1016: System Network Configuration Discovery.** Adversaries collect information about the compromised machine and logged on user by executing commands for internal reconnaissance. Although these commands aren’t exactly found in any of the publicly available threat intelligence reports for Nefilim, these are common commands that can be seen in breach/intrusions. 
+
+```
+whoami
+ipconfig
+hostname
+net localgroup administrators
+```
