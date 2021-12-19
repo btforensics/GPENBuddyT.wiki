@@ -110,4 +110,9 @@ Note: This is not included in any of the publicly available Threat Intelligence 
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/NetScan.PNG)
 
+**T1018: Remote system discovery.** Nefilim operators read the hosts file “C:\Windows\System32\drivers\etc\hosts” to get an inventory of other systems, and to discover the hostname to IP address mappings of remote systems. To accomplish this, the following commands were executed.
 
+```
+type C:\Windows\System32\drivers\etc\hosts
+more C:\Windows\System32\drivers\etc\hosts
+```
