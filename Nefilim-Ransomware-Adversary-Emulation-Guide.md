@@ -116,3 +116,20 @@ Note: This is not included in any of the publicly available Threat Intelligence 
 type C:\Windows\System32\drivers\etc\hosts
 more C:\Windows\System32\drivers\etc\hosts
 ```
+
+**T1482: Domain Trust Discovery.** AdFind and [BloodHound/SharpHound](https://github.com/BloodHoundAD/BloodHound) were utilized to extract Active Directory attributes, allowing adversaries to discover computers, users, and groups information. 
+
+Run the following commands to extract the Active Directory information via AdFind.
+```
+adfind.exe -f “(objectcategory=person)” > ad_users.txt
+adfind.exe -f “objectcategory=computer” > ad_computers.txt
+adfind.exe -sc trustdmp > trustdmp.txt
+adfind.exe -subnets -f (objectCategory=subnet) > subnets.txt
+adfind.exe -gcb -sc trustdmp > trustdmp.txt
+adfind.exe -sc domainlist > domainlist.txt
+adfind.exe -sc dcmodes > dcmodes.txt
+adfind.exe -sc dclist > dclist.txt
+adfind.exe -sc computers_pwdnotreqd > computers_pwdnotreqd.txt
+```
+
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/sharphound2.png)
