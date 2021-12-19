@@ -204,3 +204,22 @@ All of the files should be in the same folder, and would look like this.
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/batchfiles.PNG)
 
 Run copy_a.bat and copy_ran.bat to copy the files over the target machine "ad-srv"
+
+**T1021.002: Remote Services: SMB/Windows Admin Shares.** now that the files a.bat and nefilim_emulate.exe have been transferred over to "ad-srv" machine, PsExec is then utilized to execute the files remotely. Two batch files were created: PsExec_a.bat which will remotely execute a.bat, and PsExec_ran.bat which will remotely execute nefilim_emulate.exe. Listed below are the contents of each batch file. 
+
+Create the contents of PsExec_a.bat using the following. This will execute a.bat to the target machine remotely. 
+
+```
+PsExec.exe \\ad-srv.demolab.tm -u demolab\studentadmin -p N0virus1 -s -d cmd.exe /c "c:\windows\temp\a.bat"
+```
+
+Create the contents of PsExec_ran.bat. This will execute nefilim_emulate.exe to the target machine remotely. 
+
+```
+PsExec.exe \\ad-srv.demolab.tm -u demolab\studentadmin -p N0virus1 -i "\\ad-srv.demolab.tm\C$\Users\studentadmin\Documents\OperationBerenstain\nefilim_emulate.exe"
+```
+
+All files should be in the same folder and will look like this.
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/psexec2.png)
+
+Run PsExec_a.bat and PsExec_ran.bat to run a.bat and nefilim_emulate.exe to the target machine remotely. 
