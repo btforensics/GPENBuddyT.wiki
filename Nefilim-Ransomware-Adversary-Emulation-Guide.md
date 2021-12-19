@@ -6,7 +6,7 @@
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CVE-2019-09781.png)
 
 ## 4.2 Persistence
-**T1574.002: Hijack Execution Flow:** DLL Side-Loading. Nefilim operators have been seen to use DLL injection techniques. 
+**T1574.002: Hijack Execution Flow: DLL Side-Loading.** Nefilim operators have been seen to use DLL injection techniques. 
 
 To emulate this, a malicious DLL “fsociety.dll” with “meterpreter/reverse_tcp” payload was first crafted using MSFvenom. 
 
