@@ -144,4 +144,6 @@ find /i "berenstain" C:\Users\user1.CORETECH\Documents\OperationBerenstain\*.txt
 
 **T1049: System Network Connections Discovery.** To laterally transfer tools, commands to map admin shares were executed. 
 
-`net use \\ad-srv\c$`
+```
+net use \\ad-srv\c$
+```
