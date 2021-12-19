@@ -18,5 +18,7 @@ The listener "exploit/multi/handler" was then configured. This is where the comp
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler.png)
 
+Type run to start listening
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler2.png)
 
 Next, PowerSploit “Invoke-DllInjection.ps1” function was employed to perform DLL injection to explorer.exe (PID 5800). Once injected, it would connect to the attacker machine (192.168.1.30) listening via “multi/handler” in Metasploit, which in turn would establish a “meterpreter reverse_tcp” shell. 
