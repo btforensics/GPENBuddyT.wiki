@@ -249,6 +249,6 @@ Press C to initiate the Cobalt Strike beacon
 
 Install MEGASync to the machine. In this screenshot, any files moved to C:\Users\studentadmin\Documents\MEGASync folder will be synced to the cloud drive automatically
 
-https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/MEGASync.PNG
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/MEGASync.PNG)
 
 
