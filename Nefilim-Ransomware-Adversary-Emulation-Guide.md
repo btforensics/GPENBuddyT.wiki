@@ -223,3 +223,9 @@ All files should be in the same folder and will look like this.
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/psexec2.png)
 
 Run PsExec_a.bat and PsExec_ran.bat to run a.bat and nefilim_emulate.exe to the target machine remotely. 
+
+## 4.8. Collection
+**T1560.001: Archive Collected Data: Archive via Utility.** Nefilim operators use 7zip to archive the critical data prior to exfiltration. 
+
+The folder “OperationBerenstein” was archived, and moved the output zip file “ad-srv.zip” directly to the MEGASync Folder. This folder is configured to sync to the cloud drive. Any files move to this directly will automatically be exfiltrated. 
+
