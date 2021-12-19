@@ -14,7 +14,7 @@ To emulate this, a malicious DLL “fsociety.dll” with “meterpreter/reverse_
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/msfvenom.png)
 
-The listener "exploit/multi/handler" was then configured. This is where the compromised machine will connect Once the DLL Injection has been executed. 
+The listener "exploit/multi/handler" was then configured. This is where the compromised machine will connect to once the DLL Injection has been executed. 
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler.png)
 
@@ -31,7 +31,7 @@ Next, type Invoke-DllInjection to side load the malicious dll (fsociety.dll). Fo
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/InvokeDLL4.png)
 
-Once injected, it would connect to the attacker machine (192.168.1.30) listening via “multi/handler” in Metasploit, which in turn would establish a “meterpreter reverse_tcp” shell. 
+Once injected, it would connect to the attacker machine (192.168.1.30:1337) listening via “multi/handler” in Metasploit, which in turn would establish a “meterpreter reverse_tcp” shell. 
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler3.png)
 
