@@ -90,3 +90,6 @@ Dump password using mimikatz, type the following:
 This dumps the user credentials:
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/mimikatz2.png)
+
+**T1555: Credentials from Password Stores.** Network Password Recovery by Nirsoft (NetPass) has been employed to extract passwords from browsers, emails, etc.
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/netpass.PNG)
