@@ -199,7 +199,7 @@ Create the content of copy_ran.bat using the following. This will copy nefilim_e
 start copy nefilim_emulate.exe \\ad-srv\c$\Users\studentadmin\Documents\OperationBerenstain\
 ```
 
-All of the files should be in the same folder, and would like like this. 
+All of the files should be in the same folder, and would look like this. 
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/batchfiles.PNG)
 
