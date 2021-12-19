@@ -244,3 +244,11 @@ Press C to initiate the Cobalt Strike beacon
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CobaltStrike.PNG)
 
+## 4.10. Exfiltration
+**T1567.002: Exfiltration Over Web Service: Exfiltration to Cloud Storage.** [MEGASync](https://mega.nz/sync) was used to exfiltrate data to cloud storage. After installing MEGASync to the machine, the folder “OperationBerenstain” has been archived and move the output zip file “ad-srv.zip” directly to the MEGASync folder. This folder is configured to sync to the cloud drive. Any files moved to this directly will automatically be exfiltrated. 
+
+Install MEGASync to the machine. In this screenshot, any files moved to C:\Users\studentadmin\Documents\MEGASync folder will be synced to the cloud drive automatically
+
+https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/MEGASync.PNG
+
+
