@@ -227,8 +227,20 @@ Run PsExec_a.bat and PsExec_ran.bat to run a.bat and nefilim_emulate.exe to the 
 ## 4.8. Collection
 **T1560.001: Archive Collected Data: Archive via Utility.** 7zip is utilized to archive the critical data prior to exfiltration. In this example all of the sensitive files are located in "Operation Berenstain" folder. 
 
-This folder has been archived and transferred to MEGASync folder. The following commands was executed. 
+This folder has been archived and transferred to MEGASync folder which is configured to sync to the cloud drive. 
+
+The following commands was executed. 
 
 ```
 7za.exe a -mx C:\Users\studentadmin\Documents\MEGASync\ad-srv.zip C:\Users\studentadmin\Documents\OperationBerenstain
 ```
+## 4.9. Command and Control 
+
+**T1071: Application Layer Protocol.** Nefilim operators download a Cobalt Strike beacon to establish a backdoor and remain persistent in the environment. Cobalt Strike is a legitimate Red Team tool; however, in the hands of the attacker, this can be abused maliciously. A Cobalt Strike beacon was emulated using [APTSimulator](https://github.com/NextronSystems/APTSimulator) (Nextron Systems, 2021). 
+
+Run `APTsimulator.bat` via the command line
+
+Press C to initiate the Cobalt Strike beacon
+
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CobaltStrike.PNG)
+
