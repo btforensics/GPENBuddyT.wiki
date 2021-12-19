@@ -1,6 +1,6 @@
 This page contains the complete Adversary Emulation Guide for the TTPs of Nefilim Ransomware. 
 
-This guide is created for the research paper **Adversary Emulation: Nefilim Ransomware vs. Security Onion** authored by Buddy Tancio. 
+This guide is created by Buddy Tancio in reference of the research paper **Adversary Emulation: Nefilim Ransomware vs. Security Onion** 
 
 ## 4.1. Initial Access
 **T1190: Exploit Public-Facing Application.** Nefilim operators exploit public-facing applications for initial access. In many cases, they use the CVE-2019-19781 Remote Code Execution vulnerability of Citrix Application Delivery Controllers (ADC) and gateway devices. The "cve-2019-19781_scanner.py" by [TrustedSec](https://github.com/trustedsec/cve-2019-19781) was used for the emulation. 
