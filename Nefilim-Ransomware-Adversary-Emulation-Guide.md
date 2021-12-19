@@ -27,9 +27,11 @@ In the victim machine, download PowerSploit [Invoke-DllInjection.ps1](https://gi
 In PowerShell, use Import-Module to load the Invoke-DllInjection.ps1 file. Type "R" if prompted by a Security Warning. 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/InvokeDLL.png)
 
-Next, type Invoke-DllInjection to side load the malicious dll (fsociety.dll). For this example it was sideloaded to explorer.exe (PID 5800)
+Next, type Invoke-DllInjection to side load the malicious dll (fsociety.dll). For this example it was sideloaded to explorer.exe (PID 5800).
+
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/InvokeDLL4.png)
 
 Once injected, it would connect to the attacker machine (192.168.1.30) listening via “multi/handler” in Metasploit, which in turn would establish a “meterpreter reverse_tcp” shell. 
+
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/multihandler3.png)
 
