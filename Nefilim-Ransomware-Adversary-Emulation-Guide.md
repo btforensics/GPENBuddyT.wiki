@@ -67,3 +67,7 @@ set lport 1234
 Type run, meterpreter shell will be established
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/smbpsexec2.png)
 
+**T1562.001: Impair Defenses: Disable or Modify Tools.** In this emulation, a free endpoint security [Immunet](https://www.immunet.com/index) was installed in win10-client1 (192.168.1.11). GMER and Revo Uninstaller were employed to terminate the “Immunet” process and then uninstall the program. 
+
+In RevoUninstaller, locate Immunet then click Uninstall
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/Immunet.PNG)
