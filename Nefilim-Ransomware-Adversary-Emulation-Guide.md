@@ -131,5 +131,13 @@ adfind.exe -sc dcmodes > dcmodes.txt
 adfind.exe -sc dclist > dclist.txt
 adfind.exe -sc computers_pwdnotreqd > computers_pwdnotreqd.txt
 ```
+Run SharpHound.exe
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/sharphound2.png)
+
+**T1083: File and Directory Discovery.**  Nefilim uses specific FileAPI functions such as FindFirstFileW, lstrcmpiW and FindNextFileW to discover files. Since a real sample of Nefilim Ransomware is not utilized for this exercise, as an alternative, the commands “tree” and “find” were employed to enumerate certain files in the machine. The following commands were executed.
+
+```
+tree
+find /i "berenstain" C:\Users\user1.CORETECH\Documents\OperationBerenstain\*.txt
+```
