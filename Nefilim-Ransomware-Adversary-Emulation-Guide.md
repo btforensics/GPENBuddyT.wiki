@@ -7,5 +7,5 @@ The following commands was executed:
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CVE-2019-09781.png)
 
-## Persistence
+## 4.2 Persistence
 **T1574.002: Hijack Execution Flow:** DLL Side-Loading. Nefilim operators have been seen to use DLL injection techniques. To emulate this, a malicious DLL “fsociety.dll” with “meterpreter/reverse_tcp” payload was crafted using MSFvenom, and then PowerSploit “Invoke-DllInjection.ps1” function was employed to perform DLL injection to explorer.exe (PID 5800). Once injected, it would connect to the attacker machine (192.168.1.30) listening via “multi/handler” in Metasploit, which in turn would establish a “meterpreter reverse_tcp” shell. 
