@@ -44,7 +44,7 @@ Once injected, it would connect to the attacker machine (192.168.1.30:1337) list
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CVE-2017-0213.PNG)
 
-## 4.3 Defense Evasion
+## 4.4 Defense Evasion
 
 **T1550: Use Alternate Authentication Material: Pass the Hash.** The “exploit/windows/smb/PsExec” module of Metasploit has been utilized to emulate the pass-the-hash technique. 
 
@@ -75,3 +75,18 @@ In RevoUninstaller, locate Immunet then click Uninstall
 **T1070.004: Indicator Removal on Host: File Deletion.** Nefilim binary deletes itself after its infection routine. Since an actual Nefilim ransomware was not used for this exercise (a customized ransomware emulator has been employed), a manual delete on the file has been executed via the command line to generate a delete telemetry. 
 
 `del "C:\Windows\Temp\nefilim_emulate.exe" /s /f /q`
+
+## 4.5 Defense Evasion
+**T1003: OS Credential Dumping.** Mimikatz was used to obtain username and password information which can be used to gain access to other systems in the network.
+
+Dump password using mimikatz, type the following:
+
+```
+> mimikatz.exe
+> log (logs to mimikatz.log)
+> privilege::debug
+> sekurlsa::logonpasswords
+```
+
+This would dump the user credentials:
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/mimikatz2.png)
