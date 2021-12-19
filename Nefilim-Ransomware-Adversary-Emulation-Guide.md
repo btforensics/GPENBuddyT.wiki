@@ -71,3 +71,7 @@ Type run, meterpreter shell will be established
 
 In RevoUninstaller, locate Immunet then click Uninstall
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/Immunet.PNG)
+
+**T1070.004: Indicator Removal on Host: File Deletion.** Nefilim binary deletes itself after its infection routine. Since an actual Nefilim ransomware was not used for this exercise (a customized ransomware emulator has been employed), a manual delete on the file has been executed via the command line to generate a delete telemetry. 
+
+`del "C:\Windows\Temp\nefilim_emulate.exe" /s /f /q`
