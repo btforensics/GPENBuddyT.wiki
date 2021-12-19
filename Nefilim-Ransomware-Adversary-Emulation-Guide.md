@@ -96,3 +96,18 @@ This dumps the user credentials:
 **T1555: Credentials from Password Stores.** [Network Password Recovery](https://www.nirsoft.net/utils/network_password_recovery.html) by Nirsoft (NetPass) has been employed to extract passwords from browsers, emails, etc.
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/netpass.PNG)
+
+## 4.5 Discovery
+**T1082: System Information Discovery.** Nefilim queries the value of Cryptographic Machine GUID, which then used to produce a unique identifier for encryption/decryption processes. 
+
+Commands to use:
+
+`reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography`
+
+**T1046: Network Service Scanning.** [NetScan](https://www.softperfect.com/products/networkscanner/) (SoftPerfect, 2021) was used to discover machines on the network. 
+
+Note: This is not included in any of the publicly available Threat Intelligence reports for Nefilim, but will use this in the emulation since there is no published info on how the attacker was able to obtain the list of machine IPs to encrypt. NetScan was executed in the machine win10-client1 (192.168.1.11) to scope active machines in the network.
+
+![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/NetScan.PNG)
+
+
