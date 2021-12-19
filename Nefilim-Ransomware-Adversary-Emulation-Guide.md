@@ -87,6 +87,6 @@ Dump password using mimikatz, type the following:
 > privilege::debug
 > sekurlsa::logonpasswords
 ```
+This dumps the user credentials:
 
-This would dump the user credentials:
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/mimikatz2.png)
