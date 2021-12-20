@@ -78,7 +78,7 @@ In RevoUninstaller, locate Immunet then click Uninstall
 
 `del "C:\Windows\Temp\nefilim_emulate.exe" /s /f /q`
 
-## 4.5 Defense Evasion
+## 4.5 Credential Access
 **T1003: OS Credential Dumping.** Mimikatz was used to obtain username and password information which can be used to gain access to other systems in the network.
 
 Dump password using mimikatz, type the following:
