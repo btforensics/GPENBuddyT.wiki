@@ -5,6 +5,7 @@ This guide is created by Buddy Tancio in reference to the GPEN GOLD research pap
 ## 4.1. Initial Access
 **T1190: Exploit Public-Facing Application.** Nefilim operators exploit public-facing applications for initial access. In many cases, they use the CVE-2019-19781 Remote Code Execution vulnerability of Citrix Application Delivery Controllers (ADC) and gateway devices. The "cve-2019-19781_scanner.py" by [TrustedSec](https://github.com/trustedsec/cve-2019-19781) was used for the emulation. 
 
+Type the following: 
 `./cve-2019-19781_scanner.py 192.168.1.1/24 443`
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/CVE-2019-09781.png)
@@ -251,7 +252,7 @@ Install MEGASync to the machine. In this screenshot, any files moved to C:\Users
 
 ![](https://github.com/btforensics/GPENBuddyT/blob/main/wiki_images/MEGASync.PNG)
 
-## 4.10. Impact
+## 4.11. Impact
 **T1490: Inhibit System Recovery.** Nefilim executes several commands to delete volume shadow copies and backups. This is a common technique that ransomware employs to prevent recovery of encrypted files. 
 
 wmic to delete all volume shadow copies on the system to prevent recovery. 
