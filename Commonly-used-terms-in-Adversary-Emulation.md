@@ -9,3 +9,6 @@
 * **Red Team.** Emulates the Tactics, Techniques, and Procedures (TTPs) of real adversaries to improve the people, processes, and technology of the target organization. <br><br>
 
 * **Purple Team.** The Red Team provides the Blue Team complete visibility of the offensive activities. Both teams work together to understand and identify gaps in the overall security posture of the organization and implement/propose the necessary improvements.<br><br>
+
+This guide is created by Buddy Tancio in reference to the GPEN GOLD research paper **"Adversary Emulation: Nefilim Ransomware vs. Security Onion"**
+
