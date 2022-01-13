@@ -25,5 +25,5 @@ By studying Nefilim ransomware through cyber threat intelligence, all of its TTP
 | **Impact** | T1490: Inhibit System Recovery | Delete all volume shadow copies, Windows recovery features and backup catalog.<br><br>Commands to use:<br>*wmic shadowcopy delete*<br>*bcdedit /set {default} recoveryenabled No*<br>*bcdedit /set {default} bootstatuspolicy ignoreallfailures*<br>*wbadmin delete catalog -quiet* |
 | **Impact** | T1486: Data Encrypted for Impact | Use a customized ransomware emulator (nefilim_emulate.exe) designed to mirror a ransomware’s characteristic and only encrypts a specific directory.<br><br>Drops ransom note “NEFILIM-DECRYPT.txt” |
 
-<br><br>
+<br>
 This guide is created by Buddy Tancio in reference to the GPEN GOLD research paper **"Adversary Emulation: Nefilim Ransomware vs. Security Onion"**
